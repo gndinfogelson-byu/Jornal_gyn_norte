@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background-color: #003366;
+    background-color: #7c93a9;
     color: white;
     text-align: center;
     padding: 20px;
@@ -22,10 +22,14 @@ main {
 }
 
 .cards {
-    display: flex;
+    /*display: flex;
     gap: 20px;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: center;*/
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
 }
 
 .card {
@@ -55,6 +59,40 @@ main {
 footer {
     text-align: center;
     padding: 15px;
-    background-color: #003366;
+    background-color: #7e94ab;
     color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.banner {
+    width: 100%;
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.construcao {
+    text-align: center;
+    padding: 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.construcao img {
+    width: 400px;
+    max-width: 100%;
 }
