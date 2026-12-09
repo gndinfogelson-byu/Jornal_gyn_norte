@@ -45,7 +45,7 @@
         Preencha o formulário abaixo.
     </p>
 
-    <form action="#" method="post">
+    <form id="formContato">
 
         <label for="nome">
             Nome
@@ -82,7 +82,9 @@
         <input
             type="tel"
             id="telefone"
-            name="telefone">
+            name="telefone"
+            placeholder="+55 (62) 99631-1236"
+            required>
 
         <label for="email">
             E-mail
@@ -122,12 +124,24 @@
             name="mensagem"
             rows="6"
             required></textarea>
-
-        <button type="submit">
-            Enviar
-        </button>
+    <button type="button" onclick="mensagemTeste()">
+        Enviar
+    </button>
 
     </form>
+
+    <p id="retorno"></p>
+
+    <script>
+
+    function mensagemTeste() {
+
+        document.getElementById("retorno").innerHTML =
+        "✅ Obrigado! Sua mensagem foi recebida para fins de teste. Em breve o sistema estará integrado.";
+        document.getElementById("formContato").reset();
+    }
+
+    </script>
 
 </main>
 

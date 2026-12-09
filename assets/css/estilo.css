@@ -267,6 +267,16 @@ nav a {
     background: #08407a;
 }
 
+#retorno {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #e8f5e9;
+    border: 1px solid #4caf50;
+    border-radius: 5px;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
 /* Responsividade para celulares */
 @media (max-width: 768px) {
 
