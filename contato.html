@@ -12,7 +12,7 @@
 <body>
     <header>
         <!-- Cabeçalho principal do site -->
-        <h1>Formulário de Pesquisa</h1>
+        <h1>Contato e Sugestões</h1>
 
         <h1>Jornal da Estaca Goiânia Norte Brasil</h1>
 
@@ -32,75 +32,105 @@
     </header>
 
     <main>
-        <form action="#" method="post">
 
-            <label for="nome-completo">Nome completo:</label>
-            <input
-                type="text"
-                id="nome-completo"
-                name="nome-completo"
-                required
-            >
+<main class="contato">
 
-            <br><br>
+    <h2>Contato e Sugestões</h2>
 
-            <label for="email-do-usuario">E-mail:</label>
-            <input type="email" id="email-do-usuario" name="email-do-usuario" required>
+    <p>
+        Quer compartilhar uma notícia, divulgar um evento da ala,
+        enviar uma foto ou sugerir melhorias para o Jornal da
+        Estaca Goiânia Norte Brasil?
 
-            <br><br>
+        Preencha o formulário abaixo.
+    </p>
 
-            <label for="quantidade">Selecione a Quantidade</label>
-            <select name="quantidade" id="quantidade">
-                <option value="1">Um</option>
-                <option value="2">Dois</option>
-                <option value="3">Três</option>
-            </select>
+    <form action="#" method="post">
 
-            <br><br>
+        <label for="nome">
+            Nome
+        </label>
 
-            <label for="navegador">Qual é o seu navegador favorito?</label>
-            <select name="navegador" id="navegador">
-                <option value="1">Chrome</option>
-                <option value="2">Safari</option>
-                <option value="3">Edge</option>
-                <option value="4">Brave</option>
-                <option value="5">Outro</option>
-            </select>
+        <input
+            type="text"
+            id="nome"
+            name="nome"
+            required>
 
-            <br><br>
+        <label for="sobrenome">
+            Sobrenome
+        </label>
 
-            <label for="pet">Você tem um bichinho de estimação em casa?</label>
-            <input type="checkbox" id="pet" name="pet">
+        <input
+            type="text"
+            id="sobrenome"
+            name="sobrenome">
 
-            <br><br>
+        <label for="ala">
+            Ala ou Ramo
+        </label>
 
-            <label for="navegador">Qual o nome do seu bichinho de estimação?</label>
-                <input type="text" id="animal_estimacao" name="animal_estimacao">
-            <br><br>
+        <input
+            type="text"
+            id="ala"
+            name="ala">
 
-            <label for="feedback">Liste os lugares onde você morou.</label>
+        <label for="telefone">
+            Telefone / WhatsApp
+        </label>
 
-            <br>
+        <input
+            type="tel"
+            id="telefone"
+            name="telefone">
 
-            <textarea
-                id="feedback"
-                name="feedback"
-                placeholder="Ex.: São Paulo, Campinas, Belo Horizonte..."
-                rows="5">
-            </textarea>
+        <label for="email">
+            E-mail
+        </label>
 
-            <br><br>
+        <input
+            type="email"
+            id="email"
+            name="email">
 
-            <button type="submit">Enviar</button>
+        <label for="assunto">
+            Assunto
+        </label>
 
-        </form>
+        <select id="assunto" name="assunto">
 
-                <h3>Conteúdo em Preparação</h3>
+            <option>Selecione...</option>
 
-                <p>
-                    Estamos trabalhando para disponibilizar esta seção em breve.
-                    Volte em alguns dias para conferir as novidades do Jornal da Estaca Goiânia Norte Brasil.
-                </p>
+            <option>Sugestão</option>
+
+            <option>Notícia</option>
+
+            <option>Evento</option>
+
+            <option>Correção</option>
+
+            <option>Outro</option>
+
+        </select>
+
+        <label for="mensagem">
+            Mensagem
+        </label>
+
+        <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="6"
+            required></textarea>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+</main>
+
 
     </main>
 
