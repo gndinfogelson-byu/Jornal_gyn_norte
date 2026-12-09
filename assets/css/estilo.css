@@ -97,54 +97,6 @@ nav a {
     max-width: 100%;
 }
 
-/* Responsividade para celulares */
-
-@media (max-width: 768px) {
-
-    header {
-        width: 100%;
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    header nav {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    footer {
-        width: 100%;
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-    }
-
-    .grid-home {
-        grid-template-columns: 1fr;
-    }
-
-    .passeio {
-        grid-template-columns: 1fr;
-    }
-
-    .contato-container {
-        flex-direction: column;
-    }
-
-    .galeria-aventuras {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero-texto {
-        width: 90%;
-        padding: 10px;
-    }
-
-    .hero-texto h1 {
-        font-size: 1.5rem;
-    }
-}
-
 /* Caixa do painel inicial com foto da capela */
 .painel-inicial {
     display: grid;
@@ -206,7 +158,7 @@ nav a {
 
 .painel-inicial {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
     padding: 20px;
 }
@@ -258,4 +210,32 @@ nav a {
 
 .caixa p {
     margin-bottom: 15px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+
+    .painel-inicial {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 20px;
+    }
+
+    .caixa {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
 }
