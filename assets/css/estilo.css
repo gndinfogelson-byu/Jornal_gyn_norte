@@ -277,6 +277,161 @@ nav a {
     font-weight: bold;
 }
 
+/* -- Página de edições -- */
+
+.edicao {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+.edicao section {
+
+    background: white;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,.10);
+
+}
+
+.edicao h2 {
+
+    color: #0B3A6D;
+
+}
+
+.capa img {
+
+    width: 100%;
+
+    border-radius: 8px;
+
+}
+
+.legenda {
+
+    text-align: center;
+
+    font-style: italic;
+
+}
+.acoes-edicao {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.acoes-edicao button {
+    background: #0B3A6D;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.data-edicao {
+    text-align: center;
+    color: #666;
+}
+
+.presidencia {
+    border-left: 6px solid #0B3A6D;
+    background: #f8f9fb;
+}
+
+/* Impressão em PDF da página de edições */
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header {
+        background: white !important;
+        color: black !important;
+        border-bottom: 2px solid #000;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .acoes-edicao {
+        display: none;
+    }
+
+    footer {
+        margin-top: 30px;
+        border-top: 1px solid #000;
+        color: #000;
+        background: white;
+    }
+
+    .edicao section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+
+@media print {
+
+    .quebra-pagina {
+        page-break-before: always;
+    }
+
+}
+
+@page {
+    margin: 2cm;
+}
+
+.cabecalho-impressao {
+    display: none;
+}
+
+@media print {
+
+    .cabecalho-impressao {
+        display: block;
+        text-align: center;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+}
+
+@media print {
+
+    .edicao section {
+        page-break-inside: avoid;
+    }
+
+}
+
+
 /* Responsividade para celulares */
 @media (max-width: 768px) {
 
