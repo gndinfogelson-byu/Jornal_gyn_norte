@@ -273,6 +273,13 @@ footer {
     margin: auto;
 }
 
+.cartaz-evento {
+    width: 15%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
 /* ===================================================== */
 /* CAPA E SUMÁRIO */
 /* ===================================================== */
