@@ -1,61 +1,167 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jornal - Sobre Nós| Estaca Goiânia Norte</title>
+    <title>Jornal - Sobre Nós | Estaca Goiânia Norte</title>
     <link rel="stylesheet" href="assets/css/estilo.css">
     <link rel="icon" type="image/png" href="assets/imagens/logo/icone-aba.png">
 </head>
-
 <body>
     <!-- Cabeçalho principal do site -->
     <header>
         <h1>Jornal da Estaca Goiânia Norte Brasil</h1>
-
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="construcao.html">Notícias</a>
-        <a href="edicoes.html">Edição Atual</a>
-        <a href="construcao.html">Sobre</a>
-        <a href="contato.html">Contato</a>
-    </nav>
-
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="edicoes.html">Edição Atual</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
     </header>
 
     <main>
-        <div class="cards">
-
-            <article class="construcao">
-                <a href="https://www.churchofjesuschrist.org/media?lang=porank">
-
-                    <img src="assets/imagens/logo/pagina-em-construcao.jpg"
-                         alt="Página em Construção">
-
-                </a>
-
-                <h3>Conteúdo em Preparação</h3>
-
+        <!-- PARTE SUPERIOR: GRID COM 2 COLUNAS (IGREJA + ESTACA) -->
+        <div class="sobre-grid">
+            
+            <!-- BLOCO 1: SOBRE A IGREJA -->
+            <section class="caixa sobre-texto">
+                <h2>A Igreja de Jesus Cristo</h2>
                 <p>
-                    Conteúdo em Preparação
-
-                    Estamos trabalhando para disponibilizar esta seção em breve.
-                    Volte em alguns dias para conferir as novidades do Jornal da Estaca Goiânia Norte Brasil.
+                    <strong>A Igreja de Jesus Cristo dos Santos dos Últimos Dias</strong> é uma comunidade cristã mundial com mais de 17 milhões de membros, dedicada a seguir os ensinamentos do Salvador e a fortalecer famílias e comunidades.
+                </p>
+                <p>
+                    Acreditamos que Deus ama todos os Seus filhos e continua a nos guiar hoje por meio de profetas vivos e das escrituras sagradas, incluindo a Bíblia e O Livro de Mórmon.
                 </p>
 
-            </article>
-        </div>       
-        
+                <h3>O que esperar ao nos visitar?</h3>
+                <p>
+                    Nossas congregações locais são organizadas por região geográfica e chamadas de <strong>alas</strong> ou <strong>ramos</strong>. Todos são bem-vindos aos nossos cultos dominicais, que duram duas horas e incluem hinos, orações, estudo das escrituras e o sacramento (santa ceia).
+                </p>
+                <p>
+                    Não temos clero remunerado; os próprios membros servem voluntariamente no ensino, na música e na liderança.
+                </p>
+                <p>
+                    <a href="https://vindeacristo.org" target="_blank">Saiba mais em VindeACristo.org &rarr;</a>
+                </p>
+            </section>
+
+            <!-- BLOCO 2: ESTACA GOIÂNIA NORTE -->
+            <section class="caixa sobre-texto">
+                <h2>Estaca Goiânia Brasil Norte</h2>
+                <p>
+                    Na organização da Igreja, um grupo de congregações próximas forma uma <strong>Estaca</strong> — uma unidade semelhante a uma diocese, cujo nome vem da imagem bíblica de uma tenda firmada por estacas (Isaías 54:2).
+                </p>
+
+                <h3>Unidades que compõem a Estaca</h3>
+                <ul class="lista-alas">
+                    <li>Ala Balneário</li>
+                    <li>Ala Criméia</li>
+                    <li>Ala Curitiba</li>
+                    <li>Ala Ipiranga</li>
+                    <li>Ala Trindade</li>
+                </ul>
+
+                <h3>Sede da Estaca &amp; Horários</h3>
+                <p>
+                    <strong>Endereço:</strong> Rua CM 10, Qd. 6ª, Lts. 1/7-17/18 — Setor Cândida de Morais, Goiânia - GO, CEP 74463-240.
+                </p>
+                <p>
+                    <strong>Reuniões na sede (Ala Ipiranga):</strong><br>
+                    Reunião Sacramental: 09h00 | Escola Dominical: 10h00
+                </p>
+
+                <!-- Botão com as coordenadas exatas para abrir no Google Maps -->
+                <a class="btn-mapa" href="https://google.com/maps?q=-16.6485925,-49.328164891" target="_blank" rel="noopener noreferrer">
+                    📍 Como chegar (Ver no Mapa)
+                </a>
+
+            </section>
+
+        </div>
+
+        <!-- PARTE INFERIOR: AS 13 REGRAS DE FÉ -->
+        <section class="caixa regras-fe">
+            <h2>Nossas Crenças: As Regras de Fé</h2>
+            <p class="intro-regras">
+                Em 1842, a pedido de um editor de jornal que desejava conhecer os princípios básicos da Igreja, o profeta Joseph Smith resumiu nossas crenças essenciais em 13 declarações diretas. Clique em cada item para ler:
+            </p>
+
+            <div class="lista-regras">
+                <details>
+                    <summary>1. Deus, o Pai Eterno, Seu Filho e o Espírito Santo</summary>
+                    <p>Cremos em Deus, o Pai Eterno, e em Seu Filho, Jesus Cristo, e no Espírito Santo.</p>
+                </details>
+
+                <details>
+                    <summary>2. Responsabilidade pelos próprios pecados</summary>
+                    <p>Cremos que os homens serão punidos por seus próprios pecados e não pela transgressão de Adão.</p>
+                </details>
+
+                <details>
+                    <summary>3. A Expiação de Cristo</summary>
+                    <p>Cremos que, por meio da Expiação de Cristo, toda a humanidade pode ser salva por obediência às leis e ordenanças do Evangelho.</p>
+                </details>
+
+                <details>
+                    <summary>4. Primeiros princípios e ordenanças do Evangelho</summary>
+                    <p>Cremos que os primeiros princípios e ordenanças do Evangelho são: primeiro, Fé no Senhor Jesus Cristo; segundo, Arrependimento; terceiro, Batismo por imersão para remissão de pecados; quarto, Imposição de mãos para o dom do Espírito Santo.</p>
+                </details>
+
+                <details>
+                    <summary>5. Chamado por Deus e autoridade do sacerdócio</summary>
+                    <p>Cremos que um homem deve ser chamado por Deus, por profecia e pela imposição de mãos, por quem possua autoridade, para pregar o Evangelho e administrar suas ordenanças.</p>
+                </details>
+
+                <details>
+                    <summary>6. A organização da Igreja primitiva</summary>
+                    <p>Cremos na mesma organização que existia na Igreja Primitiva, isto é, apóstolos, profetas, pastores, mestres, evangelistas, etc.</p>
+                </details>
+
+                <details>
+                    <summary>7. Dons espirituais</summary>
+                    <p>Cremos no dom de línguas, profecia, revelação, visões, cura, interpretação de línguas, etc.</p>
+                </details>
+
+                <details>
+                    <summary>8. A Bíblia e O Livro de Mórmon</summary>
+                    <p>Cremos ser a Bíblia a palavra de Deus, o quanto seja correta sua tradução; cremos também ser o Livro de Mórmon a palavra de Deus.</p>
+                </details>
+
+                <details>
+                    <summary>9. Revelação contínua</summary>
+                    <p>Cremos em tudo o que Deus revelou, em tudo o que Ele revela agora e cremos que Ele ainda revelará muitas coisas grandes e importantes relativas ao Reino de Deus.</p>
+                </details>
+
+                <details>
+                    <summary>10. A coligação de Israel e a volta de Cristo</summary>
+                    <p>Cremos na coligação literal de Israel e na restauração das Dez Tribos; que Sião (a Nova Jerusalém) será construída no continente americano; que Cristo reinará pessoalmente na Terra; e que a Terra será renovada e receberá a sua glória paradisíaca.</p>
+                </details>
+
+                <details>
+                    <summary>11. Liberdade de culto e consciência</summary>
+                    <p>Pretendemos o privilégio de adorar a Deus Todo-Poderoso de acordo com os ditames de nossa própria consciência; e concedemos a todos os homens o mesmo privilégio, deixando-os adorar como, onde ou o que desejarem.</p>
+                </details>
+
+                <details>
+                    <summary>12. Respeito às leis e autoridades civis</summary>
+                    <p>Cremos na submissão a reis, presidentes, governantes e magistrados; na obediência, honra e manutenção da lei.</p>
+                </details>
+
+                <details>
+                    <summary>13. Busca por tudo o que é virtuoso e amável</summary>
+                    <p>Cremos em ser honestos, verdadeiros, castos, benevolentes, virtuosos e em fazer o bem a todos os homens; na realidade, podemos dizer que seguimos a admoestação de Paulo: Cremos em todas as coisas, confiamos em todas as coisas, suportamos muitas coisas e esperamos ter a capacidade de tudo suportar. Se houver qualquer coisa virtuosa, amável, de boa fama ou louvável, nós a procuraremos.</p>
+                </details>
+            </div>
+        </section>
     </main>
 
-    <blockquote>
-    "Portanto, fortalecei vossos irmãos em todas as vossas conversações."
+    <blockquote class="citacao-rodape">
+        "Portanto, fortalecei vossos irmãos em todas as vossas conversações." — Doutrina e Convênios 108:7
     </blockquote>
 
     <footer>
         <p>&copy; 2025-2026 - Jornal da Estaca Goiânia Norte Brasil | criado por: Gelson Dias</p>
     </footer>
 </body>
-
 </html>

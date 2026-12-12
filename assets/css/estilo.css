@@ -472,6 +472,43 @@ footer {
 }
 
 /* ===================================================== */
+/* 5.2 PÁGINA DE NOTÍCIAS                                */
+/* ===================================================== */
+.noticia-destaque {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr; /* 3 colunas: esquerda, centro um pouco maior, direita */
+    gap: 25px;
+    padding: 25px;
+    align-items: center; /* Centraliza verticalmente as colunas */
+    margin-bottom: 25px;
+}
+
+.noticia-destaque h2 {
+    text-align: center;
+    font-size: clamp(13px, 1.35vw, 17px); /* Ajusta o tamanho automático para caber na linha e centraliza o texto*/
+    margin-top: 0;
+    margin-bottom: 12px;
+    line-height: 1.35;
+}
+
+.destaque-titulo {
+    display: block;
+    color: #0B3A6D;
+    font-size: clamp(14px, 1.45vw, 18px);
+    font-weight: bold;
+    margin-top: 3px;
+}
+
+
+.noticia-coluna img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+/* ===================================================== */
 /* 6. IMPRESSÃO / PDF */
 /* ===================================================== */
 
@@ -602,4 +639,95 @@ footer {
 
         box-sizing: border-box;
     }
+}
+
+    .sobre-grid,
+    .lista-alas {
+        grid-template-columns: 1fr; /* Empilha tudo em 1 coluna no celular */
+    }
+
+
+/* ===================================================== */
+/* 5.1 PÁGINA SOBRE NÓS                                  */
+/* ===================================================== */
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas iguais no computador */
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto {
+    padding: 25px;
+    line-height: 1.6;
+}
+
+.lista-alas {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Divide as alas em 2 coluninhas */
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.lista-alas li::before {
+    content: "• ";
+    color: #0B3A6D;
+    font-weight: bold;
+}
+
+.btn-mapa {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #0B3A6D;
+    color: white !important;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none !important;
+}
+
+.btn-mapa:hover {
+    background-color: #08407a;
+}
+
+/* Regras de Fé (Acordeão) */
+.regras-fe {
+    padding: 25px;
+}
+
+.intro-regras {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.lista-regras details {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    background-color: #fafafa;
+}
+
+.lista-regras summary {
+    font-weight: bold;
+    color: #0B3A6D;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.lista-regras details p {
+    margin-top: 10px;
+    margin-bottom: 0;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Estilo para a escritura antes do rodapé */
+.citacao-rodape {
+    text-align: center;
+    font-style: italic;
+    color: #0B3A6D;
+    font-size: 18px;
+    margin: 25px auto;
+    padding: 0 20px;
 }
