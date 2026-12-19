@@ -14,135 +14,64 @@
         <!-- Cabeçalho principal do site -->
         <h1>Jornal da Estaca Goiânia Norte Brasil</h1>
 
-<nav>
-    <a href="index.html">Início</a>
-    <a href="noticias.html">Notícias</a>
-    <a href="edicoes.html">Edição Atual</a>
-    <a href="sobre.html">Sobre</a>
-    <a href="contato.html">Contato</a>
-</nav>
-
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="edicoes.html">Edição Atual</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </nav>
     </header>
 
-    <main>
+    <main class="contato">
 
-<main class="contato">
+        <h2>Contato e Sugestões</h2>
 
-    <h2>Contato e Sugestões</h2>
+        <p>
+            Quer compartilhar uma notícia, divulgar um evento da ala,
+            enviar uma foto ou sugerir melhorias para o Jornal da
+            Estaca Goiânia Norte Brasil?
+            Preencha o formulário abaixo.
+        </p>
 
-    <p>
-        Quer compartilhar uma notícia, divulgar um evento da ala,
-        enviar uma foto ou sugerir melhorias para o Jornal da
-        Estaca Goiânia Norte Brasil?
+        <form action="https://formspree.io/f/xwlbokew" method="POST">
 
-        Preencha o formulário abaixo.
-    </p>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required>
 
-    <form id="formContato">
+            <label for="sobrenome">Sobrenome</label>
+            <input type="text" id="sobrenome" name="sobrenome">
 
-        <label for="nome">
-            Nome
-        </label>
+            <label for="ala">Ala ou Ramo</label>
+            <input type="text" id="ala" name="ala">
 
-        <input
-            type="text"
-            id="nome"
-            name="nome"
-            required>
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="+55 (62) 99631-1236" required>
 
-        <label for="sobrenome">
-            Sobrenome
-        </label>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
 
-        <input
-            type="text"
-            id="sobrenome"
-            name="sobrenome">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+                <option value="">Selecione...</option>
+                <option value="Sugestão">Sugestão</option>
+                <option value="Notícia">Notícia</option>
+                <option value="Evento">Evento</option>
+                <option value="Correção">Correção</option>
+                <option value="Outro">Outro</option>
+            </select>
 
-        <label for="ala">
-            Ala ou Ramo
-        </label>
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
 
-        <input
-            type="text"
-            id="ala"
-            name="ala">
+            <button type="submit">Enviar</button>
 
-        <label for="telefone">
-            Telefone / WhatsApp
-        </label>
-
-        <input
-            type="tel"
-            id="telefone"
-            name="telefone"
-            placeholder="+55 (62) 99631-1236"
-            required>
-
-        <label for="email">
-            E-mail
-        </label>
-
-        <input
-            type="email"
-            id="email"
-            name="email">
-
-        <label for="assunto">
-            Assunto
-        </label>
-
-        <select id="assunto" name="assunto">
-
-            <option>Selecione...</option>
-
-            <option>Sugestão</option>
-
-            <option>Notícia</option>
-
-            <option>Evento</option>
-
-            <option>Correção</option>
-
-            <option>Outro</option>
-
-        </select>
-
-        <label for="mensagem">
-            Mensagem
-        </label>
-
-        <textarea
-            id="mensagem"
-            name="mensagem"
-            rows="6"
-            required></textarea>
-    <button type="button" onclick="mensagemTeste()">
-        Enviar
-    </button>
-
-    </form>
-
-    <p id="retorno"></p>
-
-    <script>
-
-    function mensagemTeste() {
-
-        document.getElementById("retorno").innerHTML =
-        "✅ Obrigado! Sua mensagem foi recebida para fins de teste. Em breve o sistema estará integrado.";
-        document.getElementById("formContato").reset();
-    }
-
-    </script>
-
-</main>
-
+        </form>
 
     </main>
 
     <blockquote>
-    "Portanto, fortalecei vossos irmãos em todas as vossas conversações."
+        "Portanto, fortalecei vossos irmãos em todas as vossas conversações."
     </blockquote>
 
     <footer>
